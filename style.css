@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1680px;
+    padding: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header {
+    padding: 20px 0;
+    background-color: #1f2326;
+    color: #ffff;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.header__logo {}
+
+.header__logo-riot {
+    padding-right: 30px;
+}
+
+.header__logo-val {
+    padding-left: 30px;
+    border-left: 2px solid #ffff;
+    padding-right: 25px;
+}
+
+.header__nav {
+    margin-right: auto;
+    display: flex;
+    gap: 25px;
+}
+
+.header__link {
+    color: #ffff;
+}
+
+.header__user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__ava {
+    width: 40px;
+    right: 40;
+    border-radius: 50%;
+    object-fit: cover;
+}
